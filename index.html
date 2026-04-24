@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Social & Footer</title>
+
+    <style>
+      
+body {
+}
+.text1 {
+    color: red;
+    text-decoration: overline;
+}
+.text2 {
+    color: #71ffb0;
+    text-decoration: line-through;
+}
+.text3 {
+    color: rgb(70, 98, 120);
+    text-decoration: underline;
+}
+.text4 {
+    color: rgba(0, 0, 0, 0.4);
+    text-decoration: underline overline;
+}
+.p1 {
+    font-family: "Times New Roman", Times, serif;
+}
+.p2 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+</style>
+  
+</head>
+<body>
+
+ 
+    <h2>Bank App</h2>
+
+    <!-- Input -->
+    <label>Enter Transaction Amount</label>
+    <input type="number" id="amount" />
+
+    <br><br>
+
+    <!-- Buttons -->
+    <button onclick="credit()">Credit</button>
+    <button onclick="debit()">Debit</button>
+
+    <br><br>
+
+    <!-- Balance Display -->
+    <h3>Your Account Balance is : Rs.<span id="balance">0</span></h3>
+
+ 
+
+</body>
+</html>
